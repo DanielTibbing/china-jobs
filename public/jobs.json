@@ -1,5 +1,113 @@
 [
   {
+    "id": "siemens-529118",
+    "title": "Testing and Commissioning Engineer (Traction Power System)",
+    "company": "Siemens",
+    "location": "Singapore, Central Singapore, Singapore",
+    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529118",
+    "postedAt": "2026-12-05T04:49:20.173Z",
+    "region": "Singapore"
+  },
+  {
+    "id": "siemens-529336",
+    "title": "SCADA &amp; IT/OT Engineering Intern",
+    "company": "Siemens",
+    "location": "Singapore, Central Singapore, Singapore",
+    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529336",
+    "postedAt": "2026-12-05T04:49:13.863Z",
+    "region": "Singapore"
+  },
+  {
+    "id": "siemens-526266",
+    "title": "IT Application Solution Engineer / IT 应用解决方案工程师（仪征）",
+    "company": "Siemens",
+    "location": "Yizheng, Jiangsu Sheng, China",
+    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/526266",
+    "postedAt": "2026-12-05T04:48:54.714Z",
+    "region": "China"
+  },
+  {
+    "id": "siemens-506331",
+    "title": "硬件工程师",
+    "company": "Siemens",
+    "location": "Beijing, Beijing Shi, China",
+    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/506331",
+    "postedAt": "2026-12-05T04:48:47.899Z",
+    "region": "China"
+  },
+  {
+    "id": "siemens-522007",
+    "title": "数字化工业Sales100培训生销售工程师 北京",
+    "company": "Siemens",
+    "location": "Beijing, Beijing Shi, China",
+    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/522007",
+    "postedAt": "2026-12-05T04:48:36.927Z",
+    "region": "China"
+  },
+  {
+    "id": "sh-J02220101",
+    "title": "Digitalisation Product Manager, Regional Business Intelligence & Planning",
+    "company": "Shopee",
+    "location": "Singapore",
+    "link": "https://careers.shopee.sg/jobs/J02220101",
+    "postedAt": "2026-12-05T04:48:23.054Z",
+    "region": "Singapore"
+  },
+  {
+    "id": "sh-J02220044",
+    "title": "Product Manager Intern, Japan Market Creative Strategy & Localization (Spring 2027)",
+    "company": "Shopee",
+    "location": "Singapore",
+    "link": "https://careers.shopee.sg/jobs/J02220044",
+    "postedAt": "2026-12-05T04:48:23.054Z",
+    "region": "Singapore"
+  },
+  {
+    "id": "vo-37919-en_US",
+    "title": "Marketing Communications Manager",
+    "company": "Volvo Group",
+    "location": "Göteborg, SE, 417 15",
+    "link": "https://jobs.volvogroup.com/job/G%C3%B6teborg-Marketing-Communications-Manager-417-15/1379712255/?feedId=361555",
+    "postedAt": "2026-12-05T04:46:56.979Z",
+    "region": "Sweden"
+  },
+  {
+    "id": "gh-8447249",
+    "title": "Product Lead, Authorization Boost",
+    "company": "Stripe",
+    "location": "New York, Seattle, San Francisco, US - Remote",
+    "link": "https://stripe.com/jobs/search?gh_jid=8447249",
+    "postedAt": "2026-12-04T14:44:20-05:00",
+    "region": "Sweden"
+  },
+  {
+    "id": "gh-7939868",
+    "title": "Staff Engineer, ML Platform",
+    "company": "Stripe",
+    "location": "San Francisco, Seattle, New York City",
+    "link": "https://stripe.com/jobs/search?gh_jid=7939868",
+    "postedAt": "2026-12-04T12:01:54-05:00",
+    "region": "Sweden"
+  },
+  {
+    "id": "tt-f79c838a-2d34-41d6-a982-9707940b3333",
+    "title": "Integrated Marketing Manager, Amps",
+    "company": "Marshall",
+    "location": "Sweden",
+    "link": "https://careers.marshall.com/jobs/8843659-integrated-marketing-manager-amps",
+    "postedAt": "2026-12-04T14:39:56+01:00",
+    "region": "Sweden"
+  },
+  {
+    "id": "gh-8438926",
+    "title": "[Ads Quality] Senior Staff Machine Learning Engineer I",
+    "company": "Coupang",
+    "location": "Shanghai, China",
+    "link": "https://www.coupang.jobs/en/jobs/?gh_jid=8438926",
+    "postedAt": "2026-12-04T06:54:26-05:00",
+    "region": "China"
+  },
+  {
     "id": "siemens-530545",
     "title": "IDM Purchasing Engineer",
     "company": "Siemens",
@@ -108,159 +216,6 @@
     "region": "Sweden"
   },
   {
-    "id": "wd2-/job/Sweden---Lund/Sales-Engineer_R-124229",
-    "title": "Sales Engineer",
-    "company": "Axis Communications",
-    "location": "Sweden - Lund",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Lund/Sales-Engineer_R-124229",
-    "postedAt": "2026-12-04T11:43:00.277Z",
-    "region": "Sweden"
-  },
-  {
-    "id": "wd2-/job/Sweden---Linkping/Software-Engineering-Manager-to-Linkping_R-124386",
-    "title": "Software Engineering Manager to Linköping",
-    "company": "Axis Communications",
-    "location": "Sweden - Linköping",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Linkping/Software-Engineering-Manager-to-Linkping_R-124386",
-    "postedAt": "2026-12-04T11:43:00.277Z",
-    "region": "Sweden"
-  },
-  {
-    "id": "wd2-/job/Sweden---Lund/Linux-Kernel-Engineer_R-124426",
-    "title": "Linux Kernel Engineer",
-    "company": "Axis Communications",
-    "location": "Sweden - Lund",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Lund/Linux-Kernel-Engineer_R-124426",
-    "postedAt": "2026-12-04T11:43:00.277Z",
-    "region": "Sweden"
-  },
-  {
-    "id": "wd2-/job/Sweden---Lund/Mechanical-Engineer--Lund_R-124424",
-    "title": "Mechanical Engineer, Lund",
-    "company": "Axis Communications",
-    "location": "Sweden - Lund",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Lund/Mechanical-Engineer--Lund_R-124424",
-    "postedAt": "2026-12-04T11:43:00.277Z",
-    "region": "Sweden"
-  },
-  {
-    "id": "wd2-/job/Sweden---Lund/Senior-Software-Engineer---Edge-Video-Analytics_R-124399",
-    "title": "Senior Software Engineer - Edge Video Analytics",
-    "company": "Axis Communications",
-    "location": "Sweden - Lund",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Lund/Senior-Software-Engineer---Edge-Video-Analytics_R-124399",
-    "postedAt": "2026-12-04T11:43:00.277Z",
-    "region": "Sweden"
-  },
-  {
-    "id": "wd2-/job/Sweden---Lund/Manager-Solution---Technology-Marketing--Lund_R-123972",
-    "title": "Manager Solution & Technology Marketing, Lund",
-    "company": "Axis Communications",
-    "location": "Sweden - Lund",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Lund/Manager-Solution---Technology-Marketing--Lund_R-123972",
-    "postedAt": "2026-12-04T11:43:00.277Z",
-    "region": "Sweden"
-  },
-  {
-    "id": "wd2-/job/Sweden---Lund/Mechanical-Design-Engineer--Production-Hardware-Development_R-124395",
-    "title": "Mechanical Design Engineer, Production Hardware Development",
-    "company": "Axis Communications",
-    "location": "Sweden - Lund",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Lund/Mechanical-Design-Engineer--Production-Hardware-Development_R-124395",
-    "postedAt": "2026-12-04T11:43:00.277Z",
-    "region": "Sweden"
-  },
-  {
-    "id": "wd2-/job/Sweden---Stockholm/Engineering-Manager-Software---Stockholm_R-124349",
-    "title": "Engineering Manager Software - Stockholm",
-    "company": "Axis Communications",
-    "location": "Sweden - Stockholm",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Stockholm/Engineering-Manager-Software---Stockholm_R-124349",
-    "postedAt": "2026-12-04T11:43:00.277Z",
-    "region": "Sweden"
-  },
-  {
-    "id": "wd2-/job/Sweden---Lund/Learning---Development-Lead_R-124379",
-    "title": "Learning & Development Lead",
-    "company": "Axis Communications",
-    "location": "Sweden - Lund",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Lund/Learning---Development-Lead_R-124379",
-    "postedAt": "2026-12-04T11:43:00.277Z",
-    "region": "Sweden"
-  },
-  {
-    "id": "wd2-/job/Sweden---Lund/Engineering-Manager--Software---Developing-cutting-edge-products-with-intuitive-user-experiences_R-124197",
-    "title": "Engineering Manager, Software – Developing cutting-edge products with intuitive user experiences",
-    "company": "Axis Communications",
-    "location": "Sweden - Lund",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Lund/Engineering-Manager--Software---Developing-cutting-edge-products-with-intuitive-user-experiences_R-124197",
-    "postedAt": "2026-12-04T11:43:00.277Z",
-    "region": "Sweden"
-  },
-  {
-    "id": "wd2-/job/Sweden---Lund/Engineering-Manager---Access-Control-Development-QA_R-124384",
-    "title": "Engineering Manager – Access Control Development QA",
-    "company": "Axis Communications",
-    "location": "Sweden - Lund",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Lund/Engineering-Manager---Access-Control-Development-QA_R-124384",
-    "postedAt": "2026-12-04T11:43:00.277Z",
-    "region": "Sweden"
-  },
-  {
-    "id": "wd2-/job/Sweden---Lund/Senior-Data-Engineer--Lund_R-124210",
-    "title": "Data Engineer, Lund",
-    "company": "Axis Communications",
-    "location": "Sweden - Lund",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Lund/Senior-Data-Engineer--Lund_R-124210",
-    "postedAt": "2026-12-04T11:43:00.277Z",
-    "region": "Sweden"
-  },
-  {
-    "id": "wd2-/job/Sweden---Lund/Embedded-Software-Engineer---Radar-team_R-124358",
-    "title": "Embedded Software Engineer – Radar team",
-    "company": "Axis Communications",
-    "location": "Sweden - Lund",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Lund/Embedded-Software-Engineer---Radar-team_R-124358",
-    "postedAt": "2026-12-04T11:43:00.277Z",
-    "region": "Sweden"
-  },
-  {
-    "id": "wd2-/job/Sweden---Linkping/Quality-Assurance-Engineer--Linkping_R-124333",
-    "title": "Quality Assurance Engineer, Linköping",
-    "company": "Axis Communications",
-    "location": "Sweden - Linköping",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Linkping/Quality-Assurance-Engineer--Linkping_R-124333",
-    "postedAt": "2026-12-04T11:43:00.277Z",
-    "region": "Sweden"
-  },
-  {
-    "id": "wd2-/job/Singapore/Marketing-Director--APAC_R-124344",
-    "title": "Marketing Director, APAC",
-    "company": "Axis Communications",
-    "location": "Singapore",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Singapore/Marketing-Director--APAC_R-124344",
-    "postedAt": "2026-12-04T11:43:00.277Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Sweden---Stockholm/Senior-ASIC-Verification-Engineer-to-our-R-D-site-in-Stockholm_R-122966",
-    "title": "ASIC Verification Engineer to our R&D site in Stockholm",
-    "company": "Axis Communications",
-    "location": "Sweden - Stockholm",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Stockholm/Senior-ASIC-Verification-Engineer-to-our-R-D-site-in-Stockholm_R-122966",
-    "postedAt": "2026-12-04T11:43:00.277Z",
-    "region": "Sweden"
-  },
-  {
-    "id": "wd2-/job/China---Shanghai/Hardware-Engineering-Manager_R-124012",
-    "title": "Hardware Engineering Manager",
-    "company": "Axis Communications",
-    "location": "China - Shanghai",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/China---Shanghai/Hardware-Engineering-Manager_R-124012",
-    "postedAt": "2026-12-04T11:43:00.277Z",
-    "region": "China"
-  },
-  {
     "id": "gh-8225027",
     "title": "[Ads Quality Global Ranking] Senior Staff Machine Learning Engineer I",
     "company": "Coupang",
@@ -268,321 +223,6 @@
     "link": "https://www.coupang.jobs/en/jobs/?gh_jid=8225027",
     "postedAt": "2026-12-04T06:42:51-05:00",
     "region": "China"
-  },
-  {
-    "id": "wd2-/job/Singapore/AI-Software-Engineer_JR2025005483-1",
-    "title": "AI Software Engineer",
-    "company": "Razer",
-    "location": "Singapore",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/AI-Software-Engineer_JR2025005483-1",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Singapore/Senior-Data-Engineer_JR2025005485",
-    "title": "Senior Data Engineer",
-    "company": "Razer",
-    "location": "Singapore",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Senior-Data-Engineer_JR2025005485",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Singapore/Senior-Character-Designer--6-months-contract-_JR2026007640",
-    "title": "Character Art Lead/ Designer (6-months Fixed Term Contract)",
-    "company": "Razer",
-    "location": "Singapore",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Senior-Character-Designer--6-months-contract-_JR2026007640",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Singapore/Marketing-Manager_JR2026008049",
-    "title": "Marketing Manager",
-    "company": "Razer",
-    "location": "Singapore",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Marketing-Manager_JR2026008049",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Singapore/Manager--Product-Marketing--Productivity-_JR2026008105",
-    "title": "Manager, Product Marketing (Productivity)",
-    "company": "Razer",
-    "location": "Singapore",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Manager--Product-Marketing--Productivity-_JR2026008105",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Singapore/Customer-Operations-Lead--Services-_JR2026008052",
-    "title": "Customer Operations Lead (Services)",
-    "company": "Razer",
-    "location": "Singapore",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Customer-Operations-Lead--Services-_JR2026008052",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Singapore/Product-Marketing-Intern--AI-Wearables-_JR2026008073",
-    "title": "Product Marketing Intern (AI Wearables)",
-    "company": "Razer",
-    "location": "Singapore",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Product-Marketing-Intern--AI-Wearables-_JR2026008073",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Singapore/Manager--IT-Helpdesk_JR2026007864",
-    "title": "Senior Security Engineer",
-    "company": "Razer",
-    "location": "Singapore",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Manager--IT-Helpdesk_JR2026007864",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Singapore/Associate-Data-Engineer_JR2026007994-1",
-    "title": "Associate Data Engineer",
-    "company": "Razer",
-    "location": "Singapore",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Associate-Data-Engineer_JR2026007994-1",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Chengdu/Senior-Machine-Learning-Engineer_JR2025005657",
-    "title": "Senior Machine Learning Engineer",
-    "company": "Razer",
-    "location": "Chengdu",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Chengdu/Senior-Machine-Learning-Engineer_JR2025005657",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "China"
-  },
-  {
-    "id": "wd2-/job/Singapore/Director--D2C-Digital-Marketing_JR2026008005-1",
-    "title": "Director, D2C Digital Marketing",
-    "company": "Razer",
-    "location": "Singapore",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Director--D2C-Digital-Marketing_JR2026008005-1",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Singapore/Senior-Electronics-Engineer-II_JR2025005459",
-    "title": "Senior Electronics Engineer I",
-    "company": "Razer",
-    "location": "Singapore",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Senior-Electronics-Engineer-II_JR2025005459",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Singapore/Senior-Platform-Engineer_JR2026008015",
-    "title": "Senior Platform Engineer",
-    "company": "Razer",
-    "location": "Singapore",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Senior-Platform-Engineer_JR2026008015",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Singapore/Software-Engineer--Android-_JR2026007989",
-    "title": "Software Engineer (Android)",
-    "company": "Razer",
-    "location": "Singapore",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Software-Engineer--Android-_JR2026007989",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Singapore/Regional-Category-Manager_JR2026007618",
-    "title": "Regional Category Manager (Product Marketing)",
-    "company": "Razer",
-    "location": "Singapore",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Regional-Category-Manager_JR2026007618",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Shenzhen/Senior-Firmware-Engineer_JR2026008022",
-    "title": "Senior Firmware Engineer",
-    "company": "Razer",
-    "location": "Shenzhen",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Shenzhen/Senior-Firmware-Engineer_JR2026008022",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "China"
-  },
-  {
-    "id": "wd2-/job/Chengdu/Product-Developer_JR2026007983",
-    "title": "Product Developer",
-    "company": "Razer",
-    "location": "Chengdu",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Chengdu/Product-Developer_JR2026007983",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "China"
-  },
-  {
-    "id": "wd2-/job/Singapore/Performance-Marketing-Specialist_JR2026007926",
-    "title": "Performance Marketing Specialist",
-    "company": "Razer",
-    "location": "Singapore",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Performance-Marketing-Specialist_JR2026007926",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Singapore/AI-Engineer-Intern_JR2026006947",
-    "title": "AI Engineer Intern",
-    "company": "Razer",
-    "location": "Singapore",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/AI-Engineer-Intern_JR2026006947",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Singapore/Global-Esports-Marketing-Specialist_JR2026007857",
-    "title": "Global Esports Marketing Specialist",
-    "company": "Razer",
-    "location": "Singapore",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Global-Esports-Marketing-Specialist_JR2026007857",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Singapore/Product-Quality-Engineer--1-year-Fixed-Term-Contract-_JR2026007875",
-    "title": "Product Quality Engineer (1-year Fixed Term Contract)",
-    "company": "Razer",
-    "location": "Singapore",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Product-Quality-Engineer--1-year-Fixed-Term-Contract-_JR2026007875",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Singapore/Associate-Retail-Marketing-Manager_JR2026007778",
-    "title": "Associate Retail Marketing Manager",
-    "company": "Razer",
-    "location": "Singapore",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Associate-Retail-Marketing-Manager_JR2026007778",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Chengdu/Technical-Support-Engineer_JR2026007816",
-    "title": "Technical Support Engineer",
-    "company": "Razer",
-    "location": "Chengdu",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Chengdu/Technical-Support-Engineer_JR2026007816",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "China"
-  },
-  {
-    "id": "wd2-/job/Singapore/Principal-Engineer_JR2026007789",
-    "title": "Principal Engineer",
-    "company": "Razer",
-    "location": "Singapore",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Principal-Engineer_JR2026007789",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Singapore/Senior-Software-Engineering-II_JR2025004977",
-    "title": "Principal Architect Engineer",
-    "company": "Razer",
-    "location": "Singapore",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Senior-Software-Engineering-II_JR2025004977",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Chengdu/Senior-Software-QA-Engineer_JR2026007665",
-    "title": "Senior Software QA Engineer",
-    "company": "Razer",
-    "location": "Chengdu",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Chengdu/Senior-Software-QA-Engineer_JR2026007665",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "China"
-  },
-  {
-    "id": "wd2-/job/Chengdu/Senior-Software-Automation-Testing-Engineer_JR2026007666",
-    "title": "Senior Software Automation Testing Engineer",
-    "company": "Razer",
-    "location": "Chengdu",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Chengdu/Senior-Software-Automation-Testing-Engineer_JR2026007666",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "China"
-  },
-  {
-    "id": "wd2-/job/Singapore/Senior-Product-Manager--Software-Ecosystem_JR2025006731",
-    "title": "Senior Product Manager, Software Ecosystem",
-    "company": "Razer",
-    "location": "Singapore",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Senior-Product-Manager--Software-Ecosystem_JR2025006731",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Singapore/Game-AI-Developer_JR2026007297",
-    "title": "Game AI Developer",
-    "company": "Razer",
-    "location": "Singapore",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Game-AI-Developer_JR2026007297",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Chengdu/Senior-AI-Software-Engineer_JR2026007375-1",
-    "title": "Senior AI Software Engineer",
-    "company": "Razer",
-    "location": "Chengdu",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Chengdu/Senior-AI-Software-Engineer_JR2026007375-1",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "China"
-  },
-  {
-    "id": "wd2-/job/Singapore/Product-Developer_JR2025006722",
-    "title": "Product Developer",
-    "company": "Razer",
-    "location": "Singapore",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Product-Developer_JR2025006722",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Singapore/Senior-AI-Engineer--Applied-_JR2026007067",
-    "title": "Senior AI Engineer (Applied)",
-    "company": "Razer",
-    "location": "Singapore",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Senior-AI-Engineer--Applied-_JR2026007067",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Singapore/Senior-Software-Engineer_JR2026007201",
-    "title": "Senior Software Engineer",
-    "company": "Razer",
-    "location": "Singapore",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Senior-Software-Engineer_JR2026007201",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Singapore/Senior-Product-Manager--Monetization-_JR2026007019",
-    "title": "Senior Product Manager (Monetization)",
-    "company": "Razer",
-    "location": "Singapore",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Senior-Product-Manager--Monetization-_JR2026007019",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Singapore/Cloud-Service-Development-Engineer_JR2024004749",
-    "title": "Cloud Service Development Engineer",
-    "company": "Razer",
-    "location": "Singapore",
-    "link": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Cloud-Service-Development-Engineer_JR2024004749",
-    "postedAt": "2026-12-04T11:42:48.507Z",
-    "region": "Singapore"
   },
   {
     "id": "as-5642930e-1399-4470-b3b7-6115e7112ead",
@@ -612,6 +252,15 @@
     "region": "Singapore"
   },
   {
+    "id": "ericsson-563121777643044",
+    "title": "Intern-Software Developer",
+    "company": "Ericsson",
+    "location": "Beijing,Beijing,China",
+    "link": "https://jobs.ericsson.com/careers/job/563121777643044",
+    "postedAt": "2026-12-04T01:41:30.000Z",
+    "region": "China"
+  },
+  {
     "id": "ph-JR00052370",
     "title": "Local Product Technical Lead",
     "company": "ABB",
@@ -627,15 +276,6 @@
     "link": "https://www.home.sandvik/en/careers/job-search/it-and-software-development/R0099732/",
     "postedAt": "2026-12-04T00:00:00.000Z",
     "region": "Sweden"
-  },
-  {
-    "id": "siemens-513702",
-    "title": "Zone Marketing Manager (Automation)",
-    "company": "Siemens",
-    "location": "Singapore, Central Singapore, Singapore",
-    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/513702",
-    "postedAt": "2026-12-03T22:24:14.680Z",
-    "region": "Singapore"
   },
   {
     "id": "siemens-513501",
@@ -683,15 +323,6 @@
     "region": "China"
   },
   {
-    "id": "siemens-529303",
-    "title": "研发部可持续发展工程师（LCA,EPD,Eco-design）",
-    "company": "Siemens",
-    "location": "Nanjing, Jiangsu Sheng, China",
-    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529303",
-    "postedAt": "2026-12-03T22:23:51.041Z",
-    "region": "China"
-  },
-  {
     "id": "siemens-530821",
     "title": "(SMVS)Digital System Engineer 数字化系统工程师（RDA）",
     "company": "Siemens",
@@ -706,15 +337,6 @@
     "company": "Siemens",
     "location": "Suzhou, Jiangsu Sheng, China",
     "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/521548",
-    "postedAt": "2026-12-03T22:23:47.737Z",
-    "region": "China"
-  },
-  {
-    "id": "siemens-528662",
-    "title": "高级结构工程师-电机",
-    "company": "Siemens",
-    "location": "Nanjing, Jiangsu Sheng, China",
-    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528662",
     "postedAt": "2026-12-03T22:23:47.737Z",
     "region": "China"
   },
@@ -789,6 +411,15 @@
     "link": "https://job-boards.greenhouse.io/nex/jobs/5499867008",
     "postedAt": "2026-12-03T13:48:38-05:00",
     "region": "Hong Kong"
+  },
+  {
+    "id": "ericsson-563121777685725",
+    "title": "Intern-Embedded Software Developer",
+    "company": "Ericsson",
+    "location": "Beijing,Beijing,China",
+    "link": "https://jobs.ericsson.com/careers/job/563121777685725",
+    "postedAt": "2026-12-03T11:07:44.000Z",
+    "region": "China"
   },
   {
     "id": "sr-744000164998040",
@@ -967,15 +598,6 @@
     "region": "China"
   },
   {
-    "id": "ericsson-563121777532554",
-    "title": "HW Verification Engineer",
-    "company": "Ericsson",
-    "location": "Stockholm,Stockholm,Sweden",
-    "link": "https://jobs.ericsson.com/careers/job/563121777532554",
-    "postedAt": "2026-12-01T23:32:22.000Z",
-    "region": "Sweden"
-  },
-  {
     "id": "gh-8422270",
     "title": "Staff Product Manager, Experimental Projects",
     "company": "Stripe",
@@ -1147,15 +769,6 @@
     "region": "Singapore"
   },
   {
-    "id": "vo-37738-en_US",
-    "title": "Senior Driveline Engineer",
-    "company": "Volvo Group",
-    "location": "Ji'nan, CN, 250102",
-    "link": "https://jobs.volvogroup.com/job/Ji'nan-Senior-Driveline-Engineer-250102/1379047455/?feedId=361555",
-    "postedAt": "2026-12-01T12:24:24.580Z",
-    "region": "China"
-  },
-  {
     "id": "vo-35291-en_US",
     "title": "Supplier Quality Engineer - Surface Treatment",
     "company": "Volvo Group",
@@ -1165,11 +778,20 @@
     "region": "Sweden"
   },
   {
-    "id": "vo-27781-en_US",
-    "title": "Experienced Cab & Exterior Engineer",
+    "id": "vo-37738-en_US",
+    "title": "Senior Driveline Engineer",
     "company": "Volvo Group",
     "location": "Ji'nan, CN, 250102",
-    "link": "https://jobs.volvogroup.com/job/Ji'nan-Experienced-Cab-&-Exterior-Engineer-250102/1379159355/?feedId=361555",
+    "link": "https://jobs.volvogroup.com/job/Ji'nan-Senior-Driveline-Engineer-250102/1379047455/?feedId=361555",
+    "postedAt": "2026-12-01T12:24:24.580Z",
+    "region": "China"
+  },
+  {
+    "id": "vo-37781-en_US",
+    "title": "Senior Supplier Quality Engineer",
+    "company": "Volvo Group",
+    "location": "Shanghai, CN, 201206",
+    "link": "https://jobs.volvogroup.com/job/Shanghai-Senior-Supplier-Quality-Engineer-201206/1379163455/?feedId=361555",
     "postedAt": "2026-12-01T12:24:24.580Z",
     "region": "China"
   },
@@ -1183,11 +805,11 @@
     "region": "Sweden"
   },
   {
-    "id": "vo-37781-en_US",
-    "title": "Senior Supplier Quality Engineer",
+    "id": "vo-27781-en_US",
+    "title": "Experienced Cab & Exterior Engineer",
     "company": "Volvo Group",
-    "location": "Shanghai, CN, 201206",
-    "link": "https://jobs.volvogroup.com/job/Shanghai-Senior-Supplier-Quality-Engineer-201206/1379163455/?feedId=361555",
+    "location": "Ji'nan, CN, 250102",
+    "link": "https://jobs.volvogroup.com/job/Ji'nan-Experienced-Cab-&-Exterior-Engineer-250102/1379159355/?feedId=361555",
     "postedAt": "2026-12-01T12:24:24.580Z",
     "region": "China"
   },
@@ -1255,15 +877,6 @@
     "region": "Sweden"
   },
   {
-    "id": "ericsson-563121777428537",
-    "title": "Master Developer Signal Integrity",
-    "company": "Ericsson",
-    "location": "Beijing,Beijing,China",
-    "link": "https://jobs.ericsson.com/careers/job/563121777428537",
-    "postedAt": "2026-11-30T13:30:52.000Z",
-    "region": "China"
-  },
-  {
     "id": "ericsson-563121777685726",
     "title": "Intern-Embedded Software Developer",
     "company": "Ericsson",
@@ -1289,15 +902,6 @@
     "link": "https://jobs.ashbyhq.com/airwallex/56e65cc5-719a-4e23-880e-7131ffb850df",
     "postedAt": "2026-11-30T10:12:34.280+00:00",
     "region": "Singapore"
-  },
-  {
-    "id": "siemens-529337",
-    "title": "机械开发工程师_上海金山",
-    "company": "Siemens",
-    "location": "Shanghai, Shanghai Shi, China",
-    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529337",
-    "postedAt": "2026-11-30T04:36:22.039Z",
-    "region": "China"
   },
   {
     "id": "siemens-523587",
@@ -1399,6 +1003,15 @@
     "region": "China"
   },
   {
+    "id": "ericsson-563121777136996",
+    "title": "Radar and ISAC Engineering Expert",
+    "company": "Ericsson",
+    "location": "Stockholm,Stockholm,Sweden",
+    "link": "https://jobs.ericsson.com/careers/job/563121777136996",
+    "postedAt": "2026-11-29T20:41:42.000Z",
+    "region": "Sweden"
+  },
+  {
     "id": "siemens-519809",
     "title": "Site Installation Engineer - CRL",
     "company": "Siemens",
@@ -1486,6 +1099,24 @@
     "location": "Singapore, Central Singapore, Singapore",
     "postedAt": "2026-11-27T00:00:00.000+0000",
     "region": "Singapore"
+  },
+  {
+    "id": "ericsson-563121777619253",
+    "title": "Developer",
+    "company": "Ericsson",
+    "location": "Stockholm,Stockholm,Sweden",
+    "link": "https://jobs.ericsson.com/careers/job/563121777619253",
+    "postedAt": "2026-11-26T21:28:54.000Z",
+    "region": "Sweden"
+  },
+  {
+    "id": "ericsson-563121777212620",
+    "title": "Entry level: Verification Developer",
+    "company": "Ericsson",
+    "location": "Stockholm,Stockholm,Sweden",
+    "link": "https://jobs.ericsson.com/careers/job/563121777212620",
+    "postedAt": "2026-11-26T08:11:00.000Z",
+    "region": "Sweden"
   },
   {
     "id": "sr-744000163817710",
@@ -1602,6 +1233,15 @@
     "location": "Stockholm,Stockholm,Sweden",
     "link": "https://jobs.ericsson.com/careers/job/563121777599469",
     "postedAt": "2026-11-25T12:39:16.000Z",
+    "region": "Sweden"
+  },
+  {
+    "id": "ericsson-563121777212615",
+    "title": "Entry Level: DPD Developer",
+    "company": "Ericsson",
+    "location": "Stockholm,Stockholm,Sweden",
+    "link": "https://jobs.ericsson.com/careers/job/563121777212615",
+    "postedAt": "2026-11-25T10:37:16.000Z",
     "region": "Sweden"
   },
   {
@@ -1898,15 +1538,6 @@
     "region": "Sweden"
   },
   {
-    "id": "ericsson-563121777619170",
-    "title": "Junior Software Developer",
-    "company": "Ericsson",
-    "location": "Stockholm,Stockholm,Sweden",
-    "link": "https://jobs.ericsson.com/careers/job/563121777619170",
-    "postedAt": "2026-11-23T09:35:01.000Z",
-    "region": "Sweden"
-  },
-  {
     "id": "ericsson-563121777554230",
     "title": "Digital Marketing Lead",
     "company": "Ericsson",
@@ -2049,24 +1680,6 @@
     "region": "Singapore"
   },
   {
-    "id": "sh-J02145062",
-    "title": "Regional Content Specialist, Regional Brand & Growth Marketing",
-    "company": "Shopee",
-    "location": "Singapore",
-    "link": "https://careers.shopee.sg/jobs/J02145062",
-    "postedAt": "2026-11-20T04:28:13.117Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "vo-35470-en_US",
-    "title": "Senior Software Engineer",
-    "company": "Volvo Group",
-    "location": "Göteborg, SE, 417 55",
-    "link": "https://jobs.volvogroup.com/job/G%C3%B6teborg-Senior-Software-Engineer-417-55/1369322155/?feedId=361555",
-    "postedAt": "2026-11-20T04:26:47.891Z",
-    "region": "Sweden"
-  },
-  {
     "id": "vo-32186-en_US",
     "title": "HVAC Design Engineer - Wheel Loaders & Articulated Haulers",
     "company": "Volvo Group",
@@ -2076,12 +1689,12 @@
     "region": "Sweden"
   },
   {
-    "id": "vo-37444-en_US",
-    "title": "Cybersecurity Control Framework Lead / Professional",
+    "id": "vo-35470-en_US",
+    "title": "Senior Software Engineer",
     "company": "Volvo Group",
-    "location": "Göteborg, SE, 417 15",
-    "link": "https://jobs.volvogroup.com/job/G%C3%B6teborg-Cybersecurity-Control-Framework-Lead-Professional-417-15/1377649655/?feedId=361555",
-    "postedAt": "2026-11-20T04:26:47.890Z",
+    "location": "Göteborg, SE, 417 55",
+    "link": "https://jobs.volvogroup.com/job/G%C3%B6teborg-Senior-Software-Engineer-417-55/1369322155/?feedId=361555",
+    "postedAt": "2026-11-20T04:26:47.891Z",
     "region": "Sweden"
   },
   {
@@ -2116,15 +1729,6 @@
     "location": "NYC, Chicago, Seattle, San Francisco",
     "link": "https://stripe.com/jobs/search?gh_jid=7901987",
     "postedAt": "2026-11-19T12:12:20-05:00",
-    "region": "Sweden"
-  },
-  {
-    "id": "ericsson-563121777045926",
-    "title": "ML Ops Engineer",
-    "company": "Ericsson",
-    "location": "Stockholm,Stockholm,Sweden",
-    "link": "https://jobs.ericsson.com/careers/job/563121777045926",
-    "postedAt": "2026-11-19T10:45:40.000Z",
     "region": "Sweden"
   },
   {
@@ -2305,15 +1909,6 @@
     "location": "Shanghai",
     "link": "https://jobs.ashbyhq.com/checkout.com/371b8b90-6f10-4664-b5c7-e98c1b0a0f3e",
     "postedAt": "2026-11-17T02:09:08.620+00:00",
-    "region": "China"
-  },
-  {
-    "id": "ericsson-563121777560334",
-    "title": "AI developer - Radio E2E Integration",
-    "company": "Ericsson",
-    "location": "Beijing,Beijing,China",
-    "link": "https://jobs.ericsson.com/careers/job/563121777560334",
-    "postedAt": "2026-11-16T12:36:40.000Z",
     "region": "China"
   },
   {
@@ -2533,15 +2128,6 @@
     "region": "Sweden"
   },
   {
-    "id": "vo-37052-en_US",
-    "title": "Senior System Verification Engineer Connectivity",
-    "company": "Volvo Group",
-    "location": "Eskilstuna, SE, 405 08",
-    "link": "https://jobs.volvogroup.com/job/Eskilstuna-Senior-System-Verification-Engineer-Connectivity-405-08/1376289555/?feedId=361555",
-    "postedAt": "2026-11-10T04:49:55.817Z",
-    "region": "Sweden"
-  },
-  {
     "id": "vo-36621-en_US",
     "title": "Technical Leader",
     "company": "Volvo Group",
@@ -2549,6 +2135,15 @@
     "link": "https://jobs.volvogroup.com/job/Shanghai-Technical-Leader-201206/1374347955/?feedId=361555",
     "postedAt": "2026-11-10T04:49:55.817Z",
     "region": "China"
+  },
+  {
+    "id": "vo-37052-en_US",
+    "title": "Senior System Verification Engineer Connectivity",
+    "company": "Volvo Group",
+    "location": "Eskilstuna, SE, 405 08",
+    "link": "https://jobs.volvogroup.com/job/Eskilstuna-Senior-System-Verification-Engineer-Connectivity-405-08/1376289555/?feedId=361555",
+    "postedAt": "2026-11-10T04:49:55.817Z",
+    "region": "Sweden"
   },
   {
     "id": "gh-8370373",
@@ -2566,6 +2161,15 @@
     "location": "CN - Shenzhen",
     "link": "https://jobs.ashbyhq.com/airwallex/706b42e2-4a62-448d-96e3-e3f43ff4e576",
     "postedAt": "2026-11-10T02:12:30.674+00:00",
+    "region": "China"
+  },
+  {
+    "id": "ericsson-563121777434144",
+    "title": "Data and AI engineer | Early Career Program",
+    "company": "Ericsson",
+    "location": "Beijing,Beijing,China",
+    "link": "https://jobs.ericsson.com/careers/job/563121777434144",
+    "postedAt": "2026-11-09T03:19:20.000Z",
     "region": "China"
   },
   {
@@ -2842,15 +2446,6 @@
     "company": "Shopee",
     "location": "Singapore",
     "link": "https://careers.shopee.sg/jobs/J02182941",
-    "postedAt": "2026-10-29T02:58:56.090Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "sh-J02134394",
-    "title": "Agent Application Algorithm Engineer",
-    "company": "Shopee",
-    "location": "Singapore",
-    "link": "https://careers.shopee.sg/jobs/J02134394",
     "postedAt": "2026-10-29T02:58:56.090Z",
     "region": "Singapore"
   },
@@ -3730,7 +3325,7 @@
   },
   {
     "id": "gh-7015284",
-    "title": "Principal Software Engineer, Client - Wild Rift",
+    "title": "Staff Software Engineer, Client - Wild Rift",
     "company": "Riot Games",
     "location": "Shanghai, China",
     "link": "https://www.riotgames.com/en/work-with-us/job/7015284?gh_jid=7015284",
@@ -3754,15 +3349,6 @@
     "link": "https://stripe.com/jobs/search?gh_jid=8186541",
     "postedAt": "2026-09-09T15:08:41-04:00",
     "region": "Sweden"
-  },
-  {
-    "id": "gh-8164394",
-    "title": "Head of Developer Relations, SEA and OCE",
-    "company": "Roblox",
-    "location": "Singapore",
-    "link": "https://careers.roblox.com/jobs/8164394?gh_jid=8164394",
-    "postedAt": "2026-09-09T14:31:38-04:00",
-    "region": "Singapore"
   },
   {
     "id": "gh-8185468",
@@ -3837,15 +3423,6 @@
     "region": "China"
   },
   {
-    "id": "ericsson-563121777144160",
-    "title": "2027 New Graduates - Network Engineer",
-    "company": "Ericsson",
-    "location": "Nanjing,Jiangsu,China",
-    "link": "https://jobs.ericsson.com/careers/job/563121777144160",
-    "postedAt": "2026-09-02T16:00:00.000Z",
-    "region": "China"
-  },
-  {
     "id": "ericsson-563121777144276",
     "title": "2027 New Graduates - Embedded SW Developer - Transport",
     "company": "Ericsson",
@@ -3860,6 +3437,15 @@
     "company": "Ericsson",
     "location": "Beijing,Beijing,China",
     "link": "https://jobs.ericsson.com/careers/job/563121777144238",
+    "postedAt": "2026-09-02T16:00:00.000Z",
+    "region": "China"
+  },
+  {
+    "id": "ericsson-563121777144160",
+    "title": "2027 New Graduates - Network Engineer",
+    "company": "Ericsson",
+    "location": "Nanjing,Jiangsu,China",
+    "link": "https://jobs.ericsson.com/careers/job/563121777144160",
     "postedAt": "2026-09-02T16:00:00.000Z",
     "region": "China"
   },
@@ -3888,15 +3474,6 @@
     "location": "Singapore",
     "link": "https://www.klookcareers.com/jobs-detail/d6655124-f41a-47d9-94df-8b69d89f7e5a",
     "postedAt": "2026-09-01T19:32:55",
-    "region": "Singapore"
-  },
-  {
-    "id": "kl-c07b7135-d5d5-4475-a7b5-3915e1fc5308",
-    "title": "Senior Product Manager, Insurance",
-    "company": "Klook",
-    "location": "Singapore",
-    "link": "https://www.klookcareers.com/jobs-detail/c07b7135-d5d5-4475-a7b5-3915e1fc5308",
-    "postedAt": "2026-09-01T19:24:59",
     "region": "Singapore"
   },
   {
@@ -4671,20 +4248,20 @@
     "region": "China"
   },
   {
-    "id": "gh-7786020",
-    "title": "Software Engineer, Services - Unpublished R&D Product (Contract)",
-    "company": "Riot Games",
-    "location": "Shanghai, China",
-    "link": "https://www.riotgames.com/en/work-with-us/job/7786020?gh_jid=7786020",
-    "postedAt": "2026-07-28T13:17:50-04:00",
-    "region": "China"
-  },
-  {
     "id": "gh-7449588",
     "title": "Software Engineer, Services - Unpublished R&D Product (Contract)",
     "company": "Riot Games",
     "location": "Guangzhou, China",
     "link": "https://www.riotgames.com/en/work-with-us/job/7449588?gh_jid=7449588",
+    "postedAt": "2026-07-28T13:17:50-04:00",
+    "region": "China"
+  },
+  {
+    "id": "gh-7786020",
+    "title": "Software Engineer, Services - Unpublished R&D Product (Contract)",
+    "company": "Riot Games",
+    "location": "Shanghai, China",
+    "link": "https://www.riotgames.com/en/work-with-us/job/7786020?gh_jid=7786020",
     "postedAt": "2026-07-28T13:17:50-04:00",
     "region": "China"
   },
