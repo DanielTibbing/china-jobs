@@ -1,5 +1,113 @@
 [
   {
+    "id": "siemens-516508",
+    "title": "SCADA &amp; IT/OT Engineering Intern",
+    "company": "Siemens",
+    "location": "Singapore, Central Singapore, Singapore",
+    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/516508",
+    "postedAt": "2026-12-17T03:37:44.307Z",
+    "region": "Singapore"
+  },
+  {
+    "id": "siemens-519809",
+    "title": "Site Installation Engineer - CRL",
+    "company": "Siemens",
+    "location": "Singapore, Central Singapore, Singapore",
+    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/519809",
+    "postedAt": "2026-12-17T03:37:39.419Z",
+    "region": "Singapore"
+  },
+  {
+    "id": "siemens-530985",
+    "title": "Associate Consultant-Automotive Engineering",
+    "company": "Siemens",
+    "location": "Shenzhen, Guangdong Sheng, China",
+    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530985",
+    "postedAt": "2026-12-17T03:37:28.492Z",
+    "region": "China"
+  },
+  {
+    "id": "siemens-527426",
+    "title": "高级结构工程师-伺服/变频器",
+    "company": "Siemens",
+    "location": "Nanjing, Jiangsu Sheng, China",
+    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527426",
+    "postedAt": "2026-12-17T03:37:18.146Z",
+    "region": "China"
+  },
+  {
+    "id": "siemens-523099",
+    "title": "(SMVS) Warehouse Engineer 仓库工程师（无锡）",
+    "company": "Siemens",
+    "location": "Wuxi, Jiangsu Sheng, China",
+    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/523099",
+    "postedAt": "2026-12-17T03:37:14.863Z",
+    "region": "China"
+  },
+  {
+    "id": "siemens-528780",
+    "title": "高级传感器工程师",
+    "company": "Siemens",
+    "location": "Haidian, Beijing Shi, China",
+    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528780",
+    "postedAt": "2026-12-17T03:37:14.863Z",
+    "region": "China"
+  },
+  {
+    "id": "siemens-529767",
+    "title": "西门子中国 数控系统 产品经理 南京溧水",
+    "company": "Siemens",
+    "location": "Nanjing, Jiangsu Sheng, China",
+    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529767",
+    "postedAt": "2026-12-17T03:37:07.968Z",
+    "region": "China"
+  },
+  {
+    "id": "rmk-Assa Abloy-11",
+    "title": "Continuation Mechanical Engineer",
+    "company": "Assa Abloy",
+    "location": "Shanghai, CN, 200335",
+    "link": "https://assaabloy.jobs2web.com/job/Eden-Prairie-Continuation-Mechanical-Engineer-MN-55344/1458618933/",
+    "postedAt": "2026-12-17T03:35:16.338Z",
+    "region": "China"
+  },
+  {
+    "id": "sr-744000167585749",
+    "title": "Lead Software Engineer, Streaming Data",
+    "company": "Grab",
+    "location": "Singapore, sg",
+    "link": "https://jobs.smartrecruiters.com/grab/744000167585749",
+    "postedAt": "2026-12-17T03:01:23.046Z",
+    "region": "Singapore"
+  },
+  {
+    "id": "as-2781c300-111e-4bbd-985a-407cad105f50",
+    "title": "资深技术客户专家",
+    "company": "Checkout.com",
+    "location": "Shanghai",
+    "link": "https://jobs.ashbyhq.com/checkout.com/2781c300-111e-4bbd-985a-407cad105f50",
+    "postedAt": "2026-12-17T02:44:32.205+00:00",
+    "region": "China"
+  },
+  {
+    "id": "gh-8263843",
+    "title": "Staff Software Engineer, GenAI",
+    "company": "Agoda",
+    "location": "Singapore",
+    "link": "https://job-boards.greenhouse.io/agoda/jobs/8263843",
+    "postedAt": "2026-12-16T18:00:01-05:00",
+    "region": "Singapore"
+  },
+  {
+    "id": "sr-744000167436759",
+    "title": "Lead Product Strategist",
+    "company": "Grab",
+    "location": "Singapore, sg",
+    "link": "https://jobs.smartrecruiters.com/grab/744000167436759",
+    "postedAt": "2026-12-16T13:57:31.257Z",
+    "region": "Singapore"
+  },
+  {
     "id": "siemens-533150",
     "title": "Senior Service Engineer",
     "company": "Siemens",
@@ -81,159 +189,6 @@
     "region": "China"
   },
   {
-    "id": "wd2-/job/Sweden---Lund/Embedded-SW-Engineer--Common-Core-Platform--Lund_R-124203",
-    "title": "Embedded SW Engineer, Common Core Platform, Lund",
-    "company": "Axis Communications",
-    "location": "Sweden - Lund",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Lund/Embedded-SW-Engineer--Common-Core-Platform--Lund_R-124203",
-    "postedAt": "2026-12-16T10:21:22.373Z",
-    "region": "Sweden"
-  },
-  {
-    "id": "wd2-/job/Sweden---Lund/Operativ-Testledare---Body-Worn-Solution_R-124504",
-    "title": "Test Lead – Body Worn Test, Quality Assurance, Lund",
-    "company": "Axis Communications",
-    "location": "Sweden - Lund",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Lund/Operativ-Testledare---Body-Worn-Solution_R-124504",
-    "postedAt": "2026-12-16T10:21:22.373Z",
-    "region": "Sweden"
-  },
-  {
-    "id": "wd2-/job/Sweden---Lund/Technical-Services-Engineer---French-speaking_R-124505",
-    "title": "Technical Services Engineer - French speaking",
-    "company": "Axis Communications",
-    "location": "Sweden - Lund",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Lund/Technical-Services-Engineer---French-speaking_R-124505",
-    "postedAt": "2026-12-16T10:21:22.373Z",
-    "region": "Sweden"
-  },
-  {
-    "id": "wd2-/job/Sweden---Lund/Lead-Software-Engineer--Lund_R-124480",
-    "title": "Lead Software Engineer, Lund",
-    "company": "Axis Communications",
-    "location": "Sweden - Lund",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Lund/Lead-Software-Engineer--Lund_R-124480",
-    "postedAt": "2026-12-16T10:21:22.373Z",
-    "region": "Sweden"
-  },
-  {
-    "id": "wd2-/job/Sweden---Lund/SW-QA-Engineer--Lund_R-124503",
-    "title": "SW QA Engineer, Lund",
-    "company": "Axis Communications",
-    "location": "Sweden - Lund",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Lund/SW-QA-Engineer--Lund_R-124503",
-    "postedAt": "2026-12-16T10:21:22.373Z",
-    "region": "Sweden"
-  },
-  {
-    "id": "wd2-/job/Sweden---Lund/Software-Engineer--Developer-Tools--Lund_R-124497",
-    "title": "Software Engineer, Developer Tools, Lund",
-    "company": "Axis Communications",
-    "location": "Sweden - Lund",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Lund/Software-Engineer--Developer-Tools--Lund_R-124497",
-    "postedAt": "2026-12-16T10:21:22.373Z",
-    "region": "Sweden"
-  },
-  {
-    "id": "wd2-/job/Sweden---Lund/Test-Platform-Engineer---Lund_R-124489",
-    "title": "Test Platform Engineer – Lund",
-    "company": "Axis Communications",
-    "location": "Sweden - Lund",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Lund/Test-Platform-Engineer---Lund_R-124489",
-    "postedAt": "2026-12-16T10:21:22.373Z",
-    "region": "Sweden"
-  },
-  {
-    "id": "wd2-/job/Sweden---Lund/Project-Sourcing-Lead--Lund_R-124488",
-    "title": "Project Sourcing Lead, Lund",
-    "company": "Axis Communications",
-    "location": "Sweden - Lund",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Lund/Project-Sourcing-Lead--Lund_R-124488",
-    "postedAt": "2026-12-16T10:21:22.373Z",
-    "region": "Sweden"
-  },
-  {
-    "id": "wd2-/job/Sweden---Lund/Linux-Build-System-Engineer--Lund_R-123897",
-    "title": "Linux Build System Engineer, Lund",
-    "company": "Axis Communications",
-    "location": "Sweden - Lund",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Lund/Linux-Build-System-Engineer--Lund_R-123897",
-    "postedAt": "2026-12-16T10:21:22.373Z",
-    "region": "Sweden"
-  },
-  {
-    "id": "wd2-/job/Sweden---Lund/Technical-Service-Engineer--Arabic-speaking_R-124481",
-    "title": "Technical Service Engineer, Arabic-speaking",
-    "company": "Axis Communications",
-    "location": "Sweden - Lund",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Lund/Technical-Service-Engineer--Arabic-speaking_R-124481",
-    "postedAt": "2026-12-16T10:21:22.373Z",
-    "region": "Sweden"
-  },
-  {
-    "id": "wd2-/job/Sweden---Lund/Experienced-Mechanical-Engineer--Lund_R-124393",
-    "title": "Experienced Mechanical Engineer, Lund",
-    "company": "Axis Communications",
-    "location": "Sweden - Lund",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Lund/Experienced-Mechanical-Engineer--Lund_R-124393",
-    "postedAt": "2026-12-16T10:21:22.373Z",
-    "region": "Sweden"
-  },
-  {
-    "id": "wd2-/job/Sweden---Linkping/Software-Engineering-Manager-to-Linkping_R-124386",
-    "title": "Software Engineering Manager to Linköping",
-    "company": "Axis Communications",
-    "location": "Sweden - Linköping",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Linkping/Software-Engineering-Manager-to-Linkping_R-124386",
-    "postedAt": "2026-12-16T10:21:22.373Z",
-    "region": "Sweden"
-  },
-  {
-    "id": "wd2-/job/Sweden---Lund/Linux-Kernel-Engineer_R-124426",
-    "title": "Linux Kernel Engineer",
-    "company": "Axis Communications",
-    "location": "Sweden - Lund",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Lund/Linux-Kernel-Engineer_R-124426",
-    "postedAt": "2026-12-16T10:21:22.373Z",
-    "region": "Sweden"
-  },
-  {
-    "id": "wd2-/job/Sweden---Lund/Senior-Software-Engineer---Edge-Video-Analytics_R-124399",
-    "title": "Senior Software Engineer - Edge Video Analytics",
-    "company": "Axis Communications",
-    "location": "Sweden - Lund",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Lund/Senior-Software-Engineer---Edge-Video-Analytics_R-124399",
-    "postedAt": "2026-12-16T10:21:22.373Z",
-    "region": "Sweden"
-  },
-  {
-    "id": "wd2-/job/Singapore/Marketing-Director--APAC_R-124344",
-    "title": "Marketing Director, APAC",
-    "company": "Axis Communications",
-    "location": "Singapore",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Singapore/Marketing-Director--APAC_R-124344",
-    "postedAt": "2026-12-16T10:21:22.373Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Singapore/Marketing-Executive--Southeast-Asia_R-124289",
-    "title": "Marketing Executive, Southeast Asia",
-    "company": "Axis Communications",
-    "location": "Singapore",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Singapore/Marketing-Executive--Southeast-Asia_R-124289",
-    "postedAt": "2026-12-16T10:21:22.373Z",
-    "region": "Singapore"
-  },
-  {
-    "id": "wd2-/job/Sweden---Lund/Sales-Engineer_R-124229",
-    "title": "Sales Engineer",
-    "company": "Axis Communications",
-    "location": "Sweden - Lund",
-    "link": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Lund/Sales-Engineer_R-124229",
-    "postedAt": "2026-12-16T10:21:22.372Z",
-    "region": "Sweden"
-  },
-  {
     "id": "ericsson-563121777763436",
     "title": "AI Developer - Hardware Digital",
     "company": "Ericsson",
@@ -268,6 +223,14 @@
     "region": "Sweden"
   },
   {
+    "id": "ph-JR00055973",
+    "title": "Project Engineer - B&R Automation",
+    "company": "ABB",
+    "location": "Malmo, Skane County, Sweden",
+    "postedAt": "2026-12-16T00:00:00.000+0000",
+    "region": "Sweden"
+  },
+  {
     "id": "ora-42460",
     "title": "NI Technical Sales Engineer Intern",
     "company": "Nokia",
@@ -275,15 +238,6 @@
     "link": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42460",
     "postedAt": "2026-12-16",
     "region": "Singapore"
-  },
-  {
-    "id": "ericsson-563121777700793",
-    "title": "Solution Marketing Manager | Early Career Program",
-    "company": "Ericsson",
-    "location": "Stockholm,Stockholm,Sweden",
-    "link": "https://jobs.ericsson.com/careers/job/563121777700793",
-    "postedAt": "2026-12-15T20:49:21.000Z",
-    "region": "Sweden"
   },
   {
     "id": "siemens-530195",
@@ -304,15 +258,6 @@
     "region": "Singapore"
   },
   {
-    "id": "siemens-509481",
-    "title": "CBI Data Development Engineer",
-    "company": "Siemens",
-    "location": "Singapore, Central Singapore, Singapore",
-    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/509481",
-    "postedAt": "2026-12-15T17:08:32.567Z",
-    "region": "Singapore"
-  },
-  {
     "id": "siemens-532950",
     "title": "Bid Engineer – Building Automation &amp; Fire Safety",
     "company": "Siemens",
@@ -320,33 +265,6 @@
     "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532950",
     "postedAt": "2026-12-15T17:08:28.592Z",
     "region": "Singapore"
-  },
-  {
-    "id": "siemens-515070",
-    "title": "客户支持工程师",
-    "company": "Siemens",
-    "location": "Beijing, Beijing Shi, China",
-    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/515070",
-    "postedAt": "2026-12-15T17:08:08.709Z",
-    "region": "China"
-  },
-  {
-    "id": "siemens-531935",
-    "title": "产品经理（楼宇自控阀门/执行器产品）",
-    "company": "Siemens",
-    "location": "Beijing, Beijing Shi, China",
-    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531935",
-    "postedAt": "2026-12-15T17:08:06.738Z",
-    "region": "China"
-  },
-  {
-    "id": "siemens-506332",
-    "title": "创新部门产品经理",
-    "company": "Siemens",
-    "location": "Beijing, Beijing Shi, China",
-    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/506332",
-    "postedAt": "2026-12-15T17:08:04.731Z",
-    "region": "China"
   },
   {
     "id": "siemens-528484",
@@ -518,15 +436,6 @@
     "link": "https://job-boards.greenhouse.io/adyen/jobs/8212878",
     "postedAt": "2026-12-15T01:29:19-05:00",
     "region": "Singapore"
-  },
-  {
-    "id": "ericsson-563121777438957",
-    "title": "Strategic Product Manager | Early Career Program",
-    "company": "Ericsson",
-    "location": "Stockholm,Stockholm,Sweden",
-    "link": "https://jobs.ericsson.com/careers/job/563121777438957",
-    "postedAt": "2026-12-14T21:20:56.000Z",
-    "region": "Sweden"
   },
   {
     "id": "gh-8445166",
@@ -772,20 +681,20 @@
     "region": "Sweden"
   },
   {
-    "id": "vo-38070-en_US",
-    "title": "Logistic Developer",
-    "company": "Volvo Group",
-    "location": "Eskilstuna, SE, 405 08",
-    "link": "https://jobs.volvogroup.com/job/Eskilstuna-Logistic-Developer-405-08/1380577255/?feedId=361555",
-    "postedAt": "2026-12-11T12:22:24.505Z",
-    "region": "Sweden"
-  },
-  {
     "id": "vo-38114-en_US",
     "title": "Digital Product Manager - Marketing, Communications, Competence Development & Public Channels",
     "company": "Volvo Group",
     "location": "Göteborg, SE, 417 15",
     "link": "https://jobs.volvogroup.com/job/G%C3%B6teborg-Digital-Product-Manager-Marketing%2C-Communications%2C-Competence-Development-&-Public-Channels-417-15/1380620355/?feedId=361555",
+    "postedAt": "2026-12-11T12:22:24.505Z",
+    "region": "Sweden"
+  },
+  {
+    "id": "vo-38070-en_US",
+    "title": "Logistic Developer",
+    "company": "Volvo Group",
+    "location": "Eskilstuna, SE, 405 08",
+    "link": "https://jobs.volvogroup.com/job/Eskilstuna-Logistic-Developer-405-08/1380577255/?feedId=361555",
     "postedAt": "2026-12-11T12:22:24.505Z",
     "region": "Sweden"
   },
@@ -943,15 +852,6 @@
     "region": "Singapore"
   },
   {
-    "id": "vo-37989-en_US",
-    "title": "Experienced Cab & Exterior Engineer",
-    "company": "Volvo Group",
-    "location": "Ji'nan, CN, 250102",
-    "link": "https://jobs.volvogroup.com/job/Ji'nan-Experienced-Cab-&-Exterior-Engineer-250102/1380378855/?feedId=361555",
-    "postedAt": "2026-12-10T11:37:04.518Z",
-    "region": "China"
-  },
-  {
     "id": "vo-35842-en_US",
     "title": "Senior Expert - Functional Safety Leader",
     "company": "Volvo Group",
@@ -959,6 +859,15 @@
     "link": "https://jobs.volvogroup.com/job/G%C3%B6teborg-Senior-Expert-Functional-Safety-Leader-417-15/1372752155/?feedId=361555",
     "postedAt": "2026-12-10T11:37:04.518Z",
     "region": "Sweden"
+  },
+  {
+    "id": "vo-37989-en_US",
+    "title": "Experienced Cab & Exterior Engineer",
+    "company": "Volvo Group",
+    "location": "Ji'nan, CN, 250102",
+    "link": "https://jobs.volvogroup.com/job/Ji'nan-Experienced-Cab-&-Exterior-Engineer-250102/1380378855/?feedId=361555",
+    "postedAt": "2026-12-10T11:37:04.518Z",
+    "region": "China"
   },
   {
     "id": "vo-36009-en_US",
@@ -1105,24 +1014,6 @@
     "region": "Sweden"
   },
   {
-    "id": "as-568a2a94-7316-4bcf-b2ca-829853bf0c39",
-    "title": "资深技术客户经理",
-    "company": "Checkout.com",
-    "location": "Shanghai",
-    "link": "https://jobs.ashbyhq.com/checkout.com/568a2a94-7316-4bcf-b2ca-829853bf0c39",
-    "postedAt": "2026-12-09T03:03:32.206+00:00",
-    "region": "China"
-  },
-  {
-    "id": "gh-8318506",
-    "title": "Software Engineer, Terminal Developer Productivity",
-    "company": "Stripe",
-    "location": "US - San Francisco, Seattle, New York City",
-    "link": "https://stripe.com/jobs/search?gh_jid=8318506",
-    "postedAt": "2026-12-08T17:29:44-05:00",
-    "region": "Sweden"
-  },
-  {
     "id": "gh-8465328",
     "title": "Android Engineer, Terminal, US",
     "company": "Stripe",
@@ -1168,6 +1059,15 @@
     "region": "Singapore"
   },
   {
+    "id": "ericsson-563121777681960",
+    "title": "AI and Automation Engineer",
+    "company": "Ericsson",
+    "location": "Stockholm,Stockholm,Sweden",
+    "link": "https://jobs.ericsson.com/careers/job/563121777681960",
+    "postedAt": "2026-12-08T08:18:19.000Z",
+    "region": "Sweden"
+  },
+  {
     "id": "gh-6283163004",
     "title": "Marketing Intern (Korea - Seoul)",
     "company": "Casetify",
@@ -1202,6 +1102,15 @@
     "link": "https://jobs.smartrecruiters.com/grab/744000165868573",
     "postedAt": "2026-12-08T01:09:48.218Z",
     "region": "Singapore"
+  },
+  {
+    "id": "ericsson-563121777045926",
+    "title": "ML Ops Engineer",
+    "company": "Ericsson",
+    "location": "Stockholm,Stockholm,Sweden",
+    "link": "https://jobs.ericsson.com/careers/job/563121777045926",
+    "postedAt": "2026-12-07T09:11:59.000Z",
+    "region": "Sweden"
   },
   {
     "id": "as-adbcce3d-b8a6-451a-9137-f4d17493d04f",
@@ -1509,31 +1418,6 @@
     "region": "China"
   },
   {
-    "id": "ph-JR00053260",
-    "title": "Project Lead Engineer",
-    "company": "ABB",
-    "location": "Singapore, Central Singapore, Singapore",
-    "postedAt": "2026-12-03T00:00:00.000+0000",
-    "region": "Singapore"
-  },
-  {
-    "id": "ph-JR00042053",
-    "title": "Commissioning Engineer",
-    "company": "ABB",
-    "location": "Singapore, Central Singapore, Singapore",
-    "postedAt": "2026-12-03T00:00:00.000+0000",
-    "region": "Singapore"
-  },
-  {
-    "id": "sh-J02219342",
-    "title": "HRBP Lead - Engineering, People Team",
-    "company": "Shopee",
-    "location": "Singapore",
-    "link": "https://careers.shopee.sg/jobs/J02219342",
-    "postedAt": "2026-12-02T18:38:35.730Z",
-    "region": "Singapore"
-  },
-  {
     "id": "vo-36060-en_US",
     "title": "Lead Power System & Grid Compliance",
     "company": "Volvo Group",
@@ -1584,6 +1468,15 @@
     "location": "Xinhui, Guangdong, China",
     "postedAt": "2026-12-02T00:00:00.000+0000",
     "region": "China"
+  },
+  {
+    "id": "ericsson-563121777532554",
+    "title": "HW Verification Engineer",
+    "company": "Ericsson",
+    "location": "Stockholm,Stockholm,Sweden",
+    "link": "https://jobs.ericsson.com/careers/job/563121777532554",
+    "postedAt": "2026-12-01T23:32:22.000Z",
+    "region": "Sweden"
   },
   {
     "id": "gh-8422270",
@@ -1712,20 +1605,20 @@
     "region": "Singapore"
   },
   {
-    "id": "vo-37738-en_US",
-    "title": "Senior Driveline Engineer",
-    "company": "Volvo Group",
-    "location": "Ji'nan, CN, 250102",
-    "link": "https://jobs.volvogroup.com/job/Ji'nan-Senior-Driveline-Engineer-250102/1379047455/?feedId=361555",
-    "postedAt": "2026-12-01T12:24:24.580Z",
-    "region": "China"
-  },
-  {
     "id": "vo-37781-en_US",
     "title": "Senior Supplier Quality Engineer",
     "company": "Volvo Group",
     "location": "Shanghai, CN, 201206",
     "link": "https://jobs.volvogroup.com/job/Shanghai-Senior-Supplier-Quality-Engineer-201206/1379163455/?feedId=361555",
+    "postedAt": "2026-12-01T12:24:24.580Z",
+    "region": "China"
+  },
+  {
+    "id": "vo-37738-en_US",
+    "title": "Senior Driveline Engineer",
+    "company": "Volvo Group",
+    "location": "Ji'nan, CN, 250102",
+    "link": "https://jobs.volvogroup.com/job/Ji'nan-Senior-Driveline-Engineer-250102/1379047455/?feedId=361555",
     "postedAt": "2026-12-01T12:24:24.580Z",
     "region": "China"
   },
@@ -2161,15 +2054,6 @@
     "link": "https://careers.shopee.sg/jobs/J02214112",
     "postedAt": "2026-11-19T04:37:42.740Z",
     "region": "Singapore"
-  },
-  {
-    "id": "gh-6265893004",
-    "title": "Marketing Intern, IP (HK)",
-    "company": "Casetify",
-    "location": "Kwun Tong, Hong Kong",
-    "link": "https://job-boards.greenhouse.io/casetify/jobs/6265893004",
-    "postedAt": "2026-11-18T22:15:16-05:00",
-    "region": "Hong Kong"
   },
   {
     "id": "gh-8401284",
@@ -2909,14 +2793,6 @@
     "region": "Singapore"
   },
   {
-    "id": "ph-JR00023954",
-    "title": "Commissioning Engineer机器人调试工程师",
-    "company": "ABB",
-    "location": "Shanghai, Shanghai, China",
-    "postedAt": "2026-10-22T00:00:00.000+0000",
-    "region": "China"
-  },
-  {
     "id": "ph-JR00014055",
     "title": "Electrical engineer for ELGSC",
     "company": "ABB",
@@ -2935,6 +2811,14 @@
   {
     "id": "ph-JR00030464",
     "title": "机器人调试工程师",
+    "company": "ABB",
+    "location": "Shanghai, Shanghai, China",
+    "postedAt": "2026-10-22T00:00:00.000+0000",
+    "region": "China"
+  },
+  {
+    "id": "ph-JR00023954",
+    "title": "Commissioning Engineer机器人调试工程师",
     "company": "ABB",
     "location": "Shanghai, Shanghai, China",
     "postedAt": "2026-10-22T00:00:00.000+0000",
@@ -2995,6 +2879,15 @@
     "region": "Singapore"
   },
   {
+    "id": "ericsson-563121777323810",
+    "title": "Factory of the Future Lead | Early Career Program",
+    "company": "Ericsson",
+    "location": "Nanjing,Jiangsu,China",
+    "link": "https://jobs.ericsson.com/careers/job/563121777323810",
+    "postedAt": "2026-10-16T08:28:06.000Z",
+    "region": "China"
+  },
+  {
     "id": "as-8bb6719a-71ae-48fb-a007-01fd10776587",
     "title": "Engineering Director, Org & Identity",
     "company": "Airwallex",
@@ -3037,24 +2930,6 @@
     "location": "Singapore",
     "link": "https://stripe.com/jobs/search?gh_jid=8267105",
     "postedAt": "2026-10-15T00:40:29-04:00",
-    "region": "Singapore"
-  },
-  {
-    "id": "as-78947679-269c-427f-9b09-36b716493088",
-    "title": "Software Engineer, Ecosystem",
-    "company": "Airwallex",
-    "location": "SG - Singapore",
-    "link": "https://jobs.ashbyhq.com/airwallex/78947679-269c-427f-9b09-36b716493088",
-    "postedAt": "2026-10-15T02:39:36.021+00:00",
-    "region": "Singapore"
-  },
-  {
-    "id": "as-d6562166-17e8-4df0-a97c-0596adef6bf6",
-    "title": "Senior Software Engineer, Ecosystem",
-    "company": "Airwallex",
-    "location": "SG - Singapore",
-    "link": "https://jobs.ashbyhq.com/airwallex/d6562166-17e8-4df0-a97c-0596adef6bf6",
-    "postedAt": "2026-10-15T02:39:06.444+00:00",
     "region": "Singapore"
   },
   {
@@ -3514,15 +3389,6 @@
     "region": "China"
   },
   {
-    "id": "ericsson-563121777144238",
-    "title": "2027 New Graduates - RAN Software Developer",
-    "company": "Ericsson",
-    "location": "Beijing,Beijing,China",
-    "link": "https://jobs.ericsson.com/careers/job/563121777144238",
-    "postedAt": "2026-09-02T16:00:00.000Z",
-    "region": "China"
-  },
-  {
     "id": "ericsson-563121777144276",
     "title": "2027 New Graduates - Software Developer",
     "company": "Ericsson",
@@ -3537,6 +3403,15 @@
     "company": "Ericsson",
     "location": "Nanjing,Jiangsu,China",
     "link": "https://jobs.ericsson.com/careers/job/563121777144160",
+    "postedAt": "2026-09-02T16:00:00.000Z",
+    "region": "China"
+  },
+  {
+    "id": "ericsson-563121777144238",
+    "title": "2027 New Graduates - RAN Software Developer",
+    "company": "Ericsson",
+    "location": "Beijing,Beijing,China",
+    "link": "https://jobs.ericsson.com/careers/job/563121777144238",
     "postedAt": "2026-09-02T16:00:00.000Z",
     "region": "China"
   },
