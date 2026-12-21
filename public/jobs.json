@@ -1,11 +1,74 @@
 [
   {
-    "id": "siemens-503611",
-    "title": "功率电子硬件开发工程师（变频器 / 伺服驱动器）",
+    "id": "siemens-511912",
+    "title": "(SMVS) IE Engineer (自动化项目工程师)",
+    "company": "Siemens",
+    "location": "Wuxi, Jiangsu Sheng, China",
+    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/511912",
+    "postedAt": "2026-12-21T02:48:16.182Z",
+    "region": "China"
+  },
+  {
+    "id": "siemens-531177",
+    "title": "Application Engineer-OPC",
+    "company": "Siemens",
+    "location": "Shanghai, Shanghai Shi, China",
+    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531177",
+    "postedAt": "2026-12-21T02:48:08.090Z",
+    "region": "China"
+  },
+  {
+    "id": "siemens-522385",
+    "title": "战略采购工程师（仪征）",
+    "company": "Siemens",
+    "location": "Yizheng, Jiangsu Sheng, China",
+    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/522385",
+    "postedAt": "2026-12-21T02:48:06.482Z",
+    "region": "China"
+  },
+  {
+    "id": "siemens-526916",
+    "title": "嵌入式软件工程师 (工业通讯方向)",
     "company": "Siemens",
     "location": "Nanjing, Jiangsu Sheng, China",
-    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/503611",
-    "postedAt": "2026-12-20T02:30:03.151Z",
+    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/526916",
+    "postedAt": "2026-12-21T02:48:06.482Z",
+    "region": "China"
+  },
+  {
+    "id": "siemens-530985",
+    "title": "Associate Consultant-Automotive Engineering",
+    "company": "Siemens",
+    "location": "Shenzhen, Guangdong Sheng, China",
+    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530985",
+    "postedAt": "2026-12-21T02:48:04.833Z",
+    "region": "China"
+  },
+  {
+    "id": "siemens-530986",
+    "title": "Associate Consultant-Automotive Engineering",
+    "company": "Siemens",
+    "location": "Shenzhen, Guangdong Sheng, China",
+    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530986",
+    "postedAt": "2026-12-21T02:48:03.254Z",
+    "region": "China"
+  },
+  {
+    "id": "siemens-523099",
+    "title": "(SMVS) Warehouse Engineer 仓库工程师（无锡）",
+    "company": "Siemens",
+    "location": "Wuxi, Jiangsu Sheng, China",
+    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/523099",
+    "postedAt": "2026-12-21T02:48:01.704Z",
+    "region": "China"
+  },
+  {
+    "id": "siemens-527390",
+    "title": "西门子数字化工业集团 嵌入式软件开发工程师",
+    "company": "Siemens",
+    "location": "Chengdu, Sichuan Sheng, China",
+    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527390",
+    "postedAt": "2026-12-21T02:47:51.851Z",
     "region": "China"
   },
   {
@@ -54,15 +117,6 @@
     "region": "China"
   },
   {
-    "id": "siemens-527014",
-    "title": "XAgent前沿部署工程师（FDE）",
-    "company": "Siemens",
-    "location": "Beijing, Beijing Shi, China",
-    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527014",
-    "postedAt": "2026-12-19T02:53:08.405Z",
-    "region": "China"
-  },
-  {
     "id": "siemens-506332",
     "title": "创新部门产品经理",
     "company": "Siemens",
@@ -72,12 +126,12 @@
     "region": "China"
   },
   {
-    "id": "siemens-527382",
-    "title": "西门子数字化工业集团 自动化测试工程师",
+    "id": "siemens-527014",
+    "title": "XAgent前沿部署工程师（FDE）",
     "company": "Siemens",
-    "location": "Chengdu, Sichuan Sheng, China",
-    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527382",
-    "postedAt": "2026-12-19T02:53:06.792Z",
+    "location": "Beijing, Beijing Shi, China",
+    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527014",
+    "postedAt": "2026-12-19T02:53:08.405Z",
     "region": "China"
   },
   {
@@ -153,15 +207,6 @@
     "region": "Singapore"
   },
   {
-    "id": "ericsson-563121777699313",
-    "title": "PAW Operations Engineer",
-    "company": "Ericsson",
-    "location": "Stockholm,Stockholm,Sweden",
-    "link": "https://jobs.ericsson.com/careers/job/563121777699313",
-    "postedAt": "2026-12-18T15:01:16.000Z",
-    "region": "Sweden"
-  },
-  {
     "id": "as-435393ab-9d74-4928-beab-62da866a85e7",
     "title": "Senior Software Engineer ",
     "company": "Checkout.com",
@@ -216,39 +261,12 @@
     "region": "China"
   },
   {
-    "id": "siemens-530813",
-    "title": "认证工程师 南京",
-    "company": "Siemens",
-    "location": "Nanjing, Jiangsu Sheng, China",
-    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530813",
-    "postedAt": "2026-12-18T02:53:55.252Z",
-    "region": "China"
-  },
-  {
     "id": "siemens-528668",
     "title": "研发&amp;过程质量工程师_电气方向",
     "company": "Siemens",
     "location": "Suzhou, Jiangsu Sheng, China",
     "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528668",
     "postedAt": "2026-12-18T02:53:51.988Z",
-    "region": "China"
-  },
-  {
-    "id": "siemens-530240",
-    "title": "(SPA) 研发软件开发工程师",
-    "company": "Siemens",
-    "location": "Nanjing, Jiangsu Sheng, China",
-    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530240",
-    "postedAt": "2026-12-18T02:53:45.483Z",
-    "region": "China"
-  },
-  {
-    "id": "siemens-532159",
-    "title": "(SSLS) Sr. Purchasing Engineer 高级采购工程师 闵行",
-    "company": "Siemens",
-    "location": "Minhang, Shanghai Shi, China",
-    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532159",
-    "postedAt": "2026-12-18T02:53:40.809Z",
     "region": "China"
   },
   {
@@ -319,15 +337,6 @@
     "link": "https://jobs.smartrecruiters.com/Ubisoft2/744000167640489-lead-character-artist-tom-clancy-s-the-division-2-",
     "postedAt": "2026-12-17T10:36:57.571Z",
     "region": "Sweden"
-  },
-  {
-    "id": "ericsson-563121777143101",
-    "title": "New Grad-Power Amplifier Developer-CD",
-    "company": "Ericsson",
-    "location": "Chengdu,Sichuan,China",
-    "link": "https://jobs.ericsson.com/careers/job/563121777143101",
-    "postedAt": "2026-12-17T06:09:38.000Z",
-    "region": "China"
   },
   {
     "id": "as-39db576a-4c90-4237-8186-5e59c896c022",
@@ -462,15 +471,6 @@
     "region": "China"
   },
   {
-    "id": "siemens-532783",
-    "title": "(SMVS) Manufacturing Technology 制造工程师",
-    "company": "Siemens",
-    "location": "Wuxi, Jiangsu Sheng, China",
-    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532783",
-    "postedAt": "2026-12-16T10:23:12.005Z",
-    "region": "China"
-  },
-  {
     "id": "ericsson-563121777763436",
     "title": "AI Developer - Hardware Digital",
     "company": "Ericsson",
@@ -522,6 +522,15 @@
     "region": "Singapore"
   },
   {
+    "id": "ericsson-563121777700793",
+    "title": "Solution Marketing Manager | Early Career Program",
+    "company": "Ericsson",
+    "location": "Stockholm,Stockholm,Sweden",
+    "link": "https://jobs.ericsson.com/careers/job/563121777700793",
+    "postedAt": "2026-12-15T20:49:21.000Z",
+    "region": "Sweden"
+  },
+  {
     "id": "siemens-532929",
     "title": "SCADA &amp; IT/OT Engineering Intern",
     "company": "Siemens",
@@ -537,15 +546,6 @@
     "location": "Suzhou, Jiangsu Sheng, China",
     "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529578",
     "postedAt": "2026-12-15T17:07:54.074Z",
-    "region": "China"
-  },
-  {
-    "id": "siemens-520775",
-    "title": "数字化工业 Sales100培训生_销售工程师 武汉",
-    "company": "Siemens",
-    "location": "Wuhan, Hubei Sheng, China",
-    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/520775",
-    "postedAt": "2026-12-15T17:07:40.038Z",
     "region": "China"
   },
   {
@@ -765,15 +765,6 @@
     "region": "Hong Kong"
   },
   {
-    "id": "siemens-531320",
-    "title": "(SMVS)Digital System Engineer 数字化系统工程师",
-    "company": "Siemens",
-    "location": "Wuxi, Jiangsu Sheng, China",
-    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531320",
-    "postedAt": "2026-12-11T12:24:10.700Z",
-    "region": "China"
-  },
-  {
     "id": "sh-J02222193",
     "title": "Frontend Engineer Intern, Web FE Platform (Spring 2027)",
     "company": "Shopee",
@@ -792,15 +783,6 @@
     "region": "Singapore"
   },
   {
-    "id": "vo-38070-en_US",
-    "title": "Logistic Developer",
-    "company": "Volvo Group",
-    "location": "Eskilstuna, SE, 405 08",
-    "link": "https://jobs.volvogroup.com/job/Eskilstuna-Logistic-Developer-405-08/1380577255/?feedId=361555",
-    "postedAt": "2026-12-11T12:22:24.505Z",
-    "region": "Sweden"
-  },
-  {
     "id": "vo-37944-en_US",
     "title": "Performance Marketing Expert",
     "company": "Volvo Group",
@@ -815,6 +797,15 @@
     "company": "Volvo Group",
     "location": "Göteborg, SE, 417 15",
     "link": "https://jobs.volvogroup.com/job/G%C3%B6teborg-Digital-Product-Manager-Marketing%2C-Communications%2C-Competence-Development-&-Public-Channels-417-15/1380620355/?feedId=361555",
+    "postedAt": "2026-12-11T12:22:24.505Z",
+    "region": "Sweden"
+  },
+  {
+    "id": "vo-38070-en_US",
+    "title": "Logistic Developer",
+    "company": "Volvo Group",
+    "location": "Eskilstuna, SE, 405 08",
+    "link": "https://jobs.volvogroup.com/job/Eskilstuna-Logistic-Developer-405-08/1380577255/?feedId=361555",
     "postedAt": "2026-12-11T12:22:24.505Z",
     "region": "Sweden"
   },
@@ -945,6 +936,15 @@
     "region": "Singapore"
   },
   {
+    "id": "vo-37989-en_US",
+    "title": "Experienced Cab & Exterior Engineer",
+    "company": "Volvo Group",
+    "location": "Ji'nan, CN, 250102",
+    "link": "https://jobs.volvogroup.com/job/Ji'nan-Experienced-Cab-&-Exterior-Engineer-250102/1380378855/?feedId=361555",
+    "postedAt": "2026-12-10T11:37:04.518Z",
+    "region": "China"
+  },
+  {
     "id": "vo-36009-en_US",
     "title": "Embedded Software Engineer",
     "company": "Volvo Group",
@@ -961,15 +961,6 @@
     "link": "https://jobs.volvogroup.com/job/G%C3%B6teborg-Senior-Expert-Functional-Safety-Leader-417-15/1372752155/?feedId=361555",
     "postedAt": "2026-12-10T11:37:04.518Z",
     "region": "Sweden"
-  },
-  {
-    "id": "vo-37989-en_US",
-    "title": "Experienced Cab & Exterior Engineer",
-    "company": "Volvo Group",
-    "location": "Ji'nan, CN, 250102",
-    "link": "https://jobs.volvogroup.com/job/Ji'nan-Experienced-Cab-&-Exterior-Engineer-250102/1380378855/?feedId=361555",
-    "postedAt": "2026-12-10T11:37:04.518Z",
-    "region": "China"
   },
   {
     "id": "ericsson-563121777173323",
@@ -1096,15 +1087,6 @@
     "link": "https://stripe.com/jobs/search?gh_jid=8465328",
     "postedAt": "2026-12-08T17:28:08-05:00",
     "region": "Sweden"
-  },
-  {
-    "id": "siemens-529118",
-    "title": "Testing and Commissioning Engineer (Traction Power System)",
-    "company": "Siemens",
-    "location": "Singapore, Central Singapore, Singapore",
-    "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529118",
-    "postedAt": "2026-12-08T08:46:03.218Z",
-    "region": "Singapore"
   },
   {
     "id": "sh-J02111024",
@@ -1350,15 +1332,6 @@
     "region": "China"
   },
   {
-    "id": "vo-37712-en_US",
-    "title": "Head of Manufacturing Engineering",
-    "company": "Volvo Group",
-    "location": "Hallsberg, SE, 694 82",
-    "link": "https://jobs.volvogroup.com/job/Hallsberg-Head-of-Manufacturing-Engineering-694-82/1379670155/?feedId=361555",
-    "postedAt": "2026-12-04T11:43:05.140Z",
-    "region": "Sweden"
-  },
-  {
     "id": "gh-8225027",
     "title": "[Ads Quality Global Ranking] Senior Staff Machine Learning Engineer I",
     "company": "Coupang",
@@ -1516,15 +1489,6 @@
     "location": "Xinhui, Guangdong, China",
     "postedAt": "2026-12-02T00:00:00.000+0000",
     "region": "China"
-  },
-  {
-    "id": "ericsson-563121777532554",
-    "title": "HW Verification Engineer",
-    "company": "Ericsson",
-    "location": "Stockholm,Stockholm,Sweden",
-    "link": "https://jobs.ericsson.com/careers/job/563121777532554",
-    "postedAt": "2026-12-01T23:32:22.000Z",
-    "region": "Sweden"
   },
   {
     "id": "gh-8422270",
@@ -3322,20 +3286,20 @@
     "region": "China"
   },
   {
-    "id": "ericsson-563121777144238",
-    "title": "2027 New Graduates - RAN Software Developer",
-    "company": "Ericsson",
-    "location": "Beijing,Beijing,China",
-    "link": "https://jobs.ericsson.com/careers/job/563121777144238",
-    "postedAt": "2026-09-02T16:00:00.000Z",
-    "region": "China"
-  },
-  {
     "id": "ericsson-563121777144160",
     "title": "2027 New Graduates - Network Engineer",
     "company": "Ericsson",
     "location": "Nanjing,Jiangsu,China",
     "link": "https://jobs.ericsson.com/careers/job/563121777144160",
+    "postedAt": "2026-09-02T16:00:00.000Z",
+    "region": "China"
+  },
+  {
+    "id": "ericsson-563121777144238",
+    "title": "2027 New Graduates - RAN Software Developer",
+    "company": "Ericsson",
+    "location": "Beijing,Beijing,China",
+    "link": "https://jobs.ericsson.com/careers/job/563121777144238",
     "postedAt": "2026-09-02T16:00:00.000Z",
     "region": "China"
   },
